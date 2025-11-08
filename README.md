@@ -2,6 +2,10 @@
 
 A powerful **Model Context Protocol (MCP)** server for semantic code search with shared vector database. Supports both OpenAI and Ollama for embeddings, and can index local projects or Git repositories.
 
+<a href="https://glama.ai/mcp/servers/@damian-pramparo/semantic-context-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@damian-pramparo/semantic-context-mcp/badge" alt="Enterprise Code Search Server MCP server" />
+</a>
+
 ## 🚀 Features
 
 - **Semantic code search** using AI embeddings
